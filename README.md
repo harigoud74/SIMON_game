@@ -121,26 +121,6 @@ hari
 
 ---
 
-## ⚠️ Known Issues
-
-- Random generator currently uses:
-
-```javascript
-Math.floor(Math.random()*3)
-```
-
-This only selects 3 colors instead of 4.
-
-### Fix:
-
-Replace with:
-
-```javascript
-Math.floor(Math.random()*4)
-```
-
----
-
 ## ✨ Future Improvements
 
 - Add sound effects
